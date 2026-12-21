@@ -1,0 +1,8 @@
+bin/
+obj/
+# solo la cartella dei motori nella radice (non la cartella del codice src/Tangerine.App/Engines)
+/engines/
+*.user
+.vs/
+/dist/
+/Tangerine per ufficio/*.exe
